@@ -1,0 +1,1 @@
+Today we are going to create some algorithmic art with processing. I might create some algorithmic art of the sun because, why not?
