@@ -1,0 +1,1 @@
+Yesterday we had worked together to create a Github directory using the command line.  We did this so we could get some familiarity with the command line and so we could put in some work with github. 
